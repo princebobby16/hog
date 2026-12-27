@@ -1,0 +1,20 @@
+.idea
+installer/output/
+app/.idea
+engine/.idea
+
+
+# Built programs and test output
+engine/build/
+*.exe
+*.test
+*.out
+
+# Logs and private settings
+*.log
+.env
+.env.*
+
+# Windows
+Thumbs.db
+desktop.ini
