@@ -4,6 +4,8 @@ A small, friendly task manager for Windows 11. See what's hogging your memory,
 end apps safely, and free up ports and disk space. A pig floats on your desktop
 and panics when memory runs low.
 
+![The main window, with each app as a block sized by its memory use](docs/images/apps.png)
+
 ## Features
 
 - **Apps:** see memory and CPU use as blocks or a list, with plain-English
@@ -18,11 +20,29 @@ and panics when memory runs low.
 - **Floating pig:** live stats in a small window that stays on your desktop when
   you close the main one. It can also start with Windows.
 
+![The floating pig: calm and blue, sweaty and amber, then panicked and red](docs/images/pig.png)
+
 | Memory used | The pig is |
 |---|---|
 | Under 80% | Calm and blue |
 | 80% to just under 90% | Sweaty and amber |
 | 90% or more | Panicked and red |
+
+## Screenshots
+
+The numbers in these pictures are made up.
+
+**Ports:** see what's using a port, and free it.
+
+![The Ports screen, showing that Node.js uses port 8080](docs/images/ports.png)
+
+**Focus:** close distracting apps together.
+
+![The Focus screen, asking before it closes three chosen apps](docs/images/focus.png)
+
+**Clean up:** clear caches and logs, one at a time.
+
+![The Clean up screen, listing Docker, browser and developer caches](docs/images/clean.png)
 
 ## Build it
 
